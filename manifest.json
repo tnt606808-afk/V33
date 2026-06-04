@@ -1,0 +1,17 @@
+{
+  "short_name": "EngineCalcZ",
+  "name": "Engine Calculator Z",
+  "icons": [
+    {
+      "src": "app_logo.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "index.html",
+  "background_color": "#0c1016",
+  "theme_color": "#00d9ff",
+  "display": "standalone",
+  "orientation": "portrait"
+}
